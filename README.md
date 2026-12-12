@@ -99,19 +99,19 @@ Here are some ideas to get you started:
 <p align="center"><strong>Meteorology</strong></p>
 <p align="center">
 <br/>
-Currently, <b>-3°C</b>, <b><i>few clouds</i></b> in Oslo, 🇳🇴.
+Currently, <b>-1°C</b>, <b><i>few clouds</i></b> in Oslo, 🇳🇴.
 <br/>
-Feels like <b>-3°C</b>. <b>6 hours, 1 minute, and 0 seconds</b> daylight.
+Feels like <b>-1°C</b>. <b>6 hours, 1 minute, and 0 seconds</b> daylight.
 <br/>
 Sunrise at <b>09:09</b>. Sunset at <b>15:11</b>.
 <br/>
-Temperature ranges from <b>-4°C</b> to <b>-3°C</b>.
+Temperature ranges from <b>-3°C</b> to <b>-1°C</b>.
 <br/>
-<b>88%</b> humidity. <b>1014 mbar</b> atmospheric pressure.
+<b>80%</b> humidity. <b>1014 mbar</b> atmospheric pressure.
 <br/>
 When it's dark, the <b>Waxing Crescent</b> Moon will appear like :waxing_crescent_moon:.
 <br/>
-<small>Saturday, 12 December 2026 at 10:05:19 CET</small>
+<small>Saturday, 12 December 2026 at 13:04:21 CET</small>
 <br/>
 <br/>
 The <a href="https://www.eea.europa.eu/data-and-maps/daviz/atmospheric-concentration-of-carbon-dioxide-5" target="_blank" rel="nofollow noopener noreferrer">atmosphere</a> had 340.92 CO₂ (ppm), 1600,69 CH₄ (ppb), and 303.56 N₂O (ppb) in the year that I took my first breath.
@@ -120,13 +120,13 @@ The <a href="https://www.eea.europa.eu/data-and-maps/daviz/atmospheric-concentra
 ---
 
 <p align="center">
-    Currently, <b>-3°C</b>, <b><i>few clouds</i></b> in Oslo, 🇳🇴.
+    Currently, <b>-1°C</b>, <b><i>few clouds</i></b> in Oslo, 🇳🇴.
     <br/>
     <br/>
     This <i>README<i/> file is <a href="https://medium.com/@th.guibert/how-to-create-a-self-updating-readme-md-for-your-github-profile-f8b05744ca91"
     target="_blank" rel="nofollow noopener noreferrer">generated</a><b> every 3 hours</b>.
     </br>
-    <a href="https://github.com/sheeeng/sheeeng/commits">Last modified</a> on Saturday 12 December at 10:05:16 CET.<br/>
+    <a href="https://github.com/sheeeng/sheeeng/commits">Last modified</a> on Saturday 12 December at 13:06:07 CET.<br/>
     </br>
 <p/>
 
