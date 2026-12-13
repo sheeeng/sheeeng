@@ -99,19 +99,19 @@ Here are some ideas to get you started:
 <p align="center"><strong>Meteorology</strong></p>
 <p align="center">
 <br/>
-Currently, <b>-5°C</b>, <b><i>overcast clouds</i></b> in Oslo, 🇳🇴.
+Currently, <b>-6°C</b>, <b><i>overcast clouds</i></b> in Oslo, 🇳🇴.
 <br/>
-Feels like <b>-7°C</b>. <b>6 hours, 0 minutes, and 0 seconds</b> daylight.
+Feels like <b>-6°C</b>. <b>6 hours, 0 minutes, and 0 seconds</b> daylight.
 <br/>
 Sunrise at <b>09:10</b>. Sunset at <b>15:11</b>.
 <br/>
-Temperature ranges from <b>-7°C</b> to <b>-5°C</b>.
+Temperature ranges from <b>-6°C</b> to <b>-6°C</b>.
 <br/>
-<b>64%</b> humidity. <b>1012 mbar</b> atmospheric pressure.
+<b>64%</b> humidity. <b>1013 mbar</b> atmospheric pressure.
 <br/>
 When it's dark, the <b>Waxing Crescent</b> Moon will appear like :waxing_crescent_moon:.
 <br/>
-<small>Sunday, 13 December 2026 at 13:06:03 CET</small>
+<small>Sunday, 13 December 2026 at 16:00:18 CET</small>
 <br/>
 <br/>
 The <a href="https://www.eea.europa.eu/data-and-maps/daviz/atmospheric-concentration-of-carbon-dioxide-5" target="_blank" rel="nofollow noopener noreferrer">atmosphere</a> had 340.92 CO₂ (ppm), 1600,69 CH₄ (ppb), and 303.56 N₂O (ppb) in the year that I took my first breath.
@@ -120,13 +120,13 @@ The <a href="https://www.eea.europa.eu/data-and-maps/daviz/atmospheric-concentra
 ---
 
 <p align="center">
-    Currently, <b>-5°C</b>, <b><i>overcast clouds</i></b> in Oslo, 🇳🇴.
+    Currently, <b>-6°C</b>, <b><i>overcast clouds</i></b> in Oslo, 🇳🇴.
     <br/>
     <br/>
     This <i>README<i/> file is <a href="https://medium.com/@th.guibert/how-to-create-a-self-updating-readme-md-for-your-github-profile-f8b05744ca91"
     target="_blank" rel="nofollow noopener noreferrer">generated</a><b> every 3 hours</b>.
     </br>
-    <a href="https://github.com/sheeeng/sheeeng/commits">Last modified</a> on Sunday 13 December at 13:06:02 CET.<br/>
+    <a href="https://github.com/sheeeng/sheeeng/commits">Last modified</a> on Sunday 13 December at 16:03:39 CET.<br/>
     </br>
 <p/>
 
