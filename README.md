@@ -101,17 +101,17 @@ Here are some ideas to get you started:
 <br/>
 Currently, <b>1°C</b>, <b><i>broken clouds</i></b> in Oslo, 🇳🇴.
 <br/>
-Feels like <b>-1°C</b>. <b>5 hours, 59 minutes, and 0 seconds</b> daylight.
+Feels like <b>1°C</b>. <b>5 hours, 59 minutes, and 0 seconds</b> daylight.
 <br/>
 Sunrise at <b>09:19</b>. Sunset at <b>15:18</b>.
 <br/>
-Temperature ranges from <b>-1°C</b> to <b>2°C</b>.
+Temperature ranges from <b>0°C</b> to <b>2°C</b>.
 <br/>
-<b>77%</b> humidity. <b>991 mbar</b> atmospheric pressure.
+<b>73%</b> humidity. <b>991 mbar</b> atmospheric pressure.
 <br/>
 When it's dark, the <b>Waning Gibbous</b> Moon will appear like :waning_gibbous_moon:.
 <br/>
-<small>Tuesday, 29 December 2026 at 10:04:09 CET</small>
+<small>Tuesday, 29 December 2026 at 13:05:30 CET</small>
 <br/>
 <br/>
 The <a href="https://www.eea.europa.eu/data-and-maps/daviz/atmospheric-concentration-of-carbon-dioxide-5" target="_blank" rel="nofollow noopener noreferrer">atmosphere</a> had 340.92 CO₂ (ppm), 1600,69 CH₄ (ppb), and 303.56 N₂O (ppb) in the year that I took my first breath.
@@ -126,7 +126,7 @@ The <a href="https://www.eea.europa.eu/data-and-maps/daviz/atmospheric-concentra
     This <i>README<i/> file is <a href="https://medium.com/@th.guibert/how-to-create-a-self-updating-readme-md-for-your-github-profile-f8b05744ca91"
     target="_blank" rel="nofollow noopener noreferrer">generated</a><b> every 3 hours</b>.
     </br>
-    <a href="https://github.com/sheeeng/sheeeng/commits">Last modified</a> on Tuesday 29 December at 10:04:07 CET.<br/>
+    <a href="https://github.com/sheeeng/sheeeng/commits">Last modified</a> on Tuesday 29 December at 13:05:29 CET.<br/>
     </br>
 <p/>
 
